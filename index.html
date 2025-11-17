@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melting Clock</title>
+
+  <!-- ✅ Include model-viewer script -->
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+  <!-- ✅ Link to your CSS file (check folder name and spelling) -->
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+  <main>
+    <!-- ✅ Updated model-viewer tag -->
+    <model-viewer
+      id="main-model"
+      src="assets/hammer_on_a_metal_case_the_tools_of_shoemaker_21852.glb"
+      alt="Melting Clock"
+      camera-controls
+      auto-rotate
+      ar-modes="scene-viewer webxr"
+      shadow-intensity="1"
+      exposure="1">
+
+      <!-- ✅ Hotspot button -->
+      <button 
+        slot="hotspot-main"
+        data-position="0 0.5 0"
+        data-normal="0 0 1"
+        class="hotspot"
+        id="hotspot-1">
+        <div class="hotspot-annotation">
+          Click to view details about the 3D objects of the hammer and the metal case.
+        </div>
+      </button>
+
+    </model-viewer>
+  </main>
+
+  <!-- ✅ Link to your JS file (check folder name and spelling) -->
+  <script src="js/script.js"></script>
+</body>
+</html>
